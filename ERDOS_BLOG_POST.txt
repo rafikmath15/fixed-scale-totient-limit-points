@@ -1,0 +1,34 @@
+Proposed Erdős Problems post
+
+Title:
+Partial progress on Problem 416: the conjectured ratio is always a limit point
+
+Text:
+I would like to share a partial result related to Erdős Problem 416.  This is
+not a proof that V(cx)/V(x) tends to c.
+
+Let V(x) count the distinct values of Euler's totient function not exceeding
+x.  For every fixed real c>1, I prove
+
+    liminf_{n -> infinity} |V(cn)/V(n) - c| = 0.
+
+The result is localized: for every function L(X) tending to infinity, a
+near-hit occurs at an integer n in [X,c X L(X)].  I also prove that the
+complete cluster set of V(cx)/V(x) is a closed interval containing c.
+Consequently, either the conjectured limit holds, or the quotient has
+continuum many subsequential limits.
+
+The argument is a soft but apparently unrecorded consequence of Ford's
+bounded-factor estimate.  Exact telescoping on geometric scales fixes the
+block geometric mean, while the unit jumps of V make adjacent quotient values
+asymptotically close; a first-crossing argument then gives the near-hits and
+fills the cluster interval.
+
+The manuscript also treats a matched quotient, gives precise conditional
+completion criteria, and includes reproducible exact segmented computations
+through 10^10.  These auxiliary results and computations are explicitly
+separated from the unconditional theorem.
+
+I would especially welcome comments on prior art for the limit-point and
+growing-window statements, and on whether the short proof can be sharpened to
+control the width of the cluster interval.

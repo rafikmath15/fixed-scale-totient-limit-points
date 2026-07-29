@@ -1,0 +1,26 @@
+{
+  "title": "Fixed-Scale Limit Points for the Counting Function of Distinct Euler Totients",
+  "description": "Let V(x) count the distinct values of Euler's totient function not exceeding x. Erdos and Hall asked whether V(cx)/V(x) tends to c for every fixed c > 1. This limit remains open. We prove three unconditional consequences which, to the author's knowledge, have not previously been recorded: c is a subsequential limit of V(cn)/V(n); a near-hit occurs in every interval [X, c X L(X)] for every function L(X) tending to infinity; and the complete cluster set is a closed interval containing c. Consequently, either the conjectured limit holds or the quotient has continuum many limit points. The proof combines Ford's bounded-factor estimate, an exact geometric telescoping identity, and the vanishing adjacent increments forced by the unit jumps of V. Additional matched-quotient results, conditional completion criteria, and exact segmented computations are rigorously separated from the unconditional theorem.",
+  "creators": [
+    {
+      "name": "Zeraoulia, Rafik",
+      "orcid": "0000-0002-5436-3320",
+      "affiliation": "Department of Mathematics, Faculty of Matter Sciences and Computer Science, University of Djilali Bounaama Khemis Miliana; Laboratory of Pure and Applied Mathematics, Ammar Telidji University"
+    }
+  ],
+  "keywords": [
+    "Euler totient function",
+    "distinct totient values",
+    "fixed-scale quotient",
+    "limit points",
+    "cluster set",
+    "Erdos Problem 416"
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-07-29",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "1.0"
+}
